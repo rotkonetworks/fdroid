@@ -1,0 +1,72 @@
+{
+  "repo": {
+    "description": {
+      "en-US": "F-Droid repository of Rotko Networks. Ships Zigner, the shielded air-gap signer for Zcash and Penumbra, and Bunker, the cold signer for BNB Smart Chain, built and signed by Rotko Networks."
+    },
+    "timestamp": 1795711334000
+  },
+  "packages": {
+    "net.rotko.bunker": {
+      "metadata": {
+        "added": 1795711332000,
+        "categories": [
+          "Security",
+          "Money"
+        ],
+        "issueTracker": "https://github.com/rotkonetworks/bunker/issues",
+        "lastUpdated": 1795711332000,
+        "license": "Apache-2.0",
+        "sourceCode": "https://github.com/rotkonetworks/bunker",
+        "webSite": "https://bunker.rotko.net",
+        "authorName": "Rotko Networks",
+        "authorWebSite": "https://rotko.net",
+        "name": {
+          "en-US": "Bunker"
+        },
+        "preferredSigner": "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
+      },
+      "versions": {
+        "4b5546d05c0bc0fdf3b5d6b335e5598832f6697e8dbd2fa3a55f73c5e3efd8db": {
+          "added": 1795711332000,
+          "file": {
+            "name": "/Bunker-v0.1.0.apk",
+            "sha256": "4b5546d05c0bc0fdf3b5d6b335e5598832f6697e8dbd2fa3a55f73c5e3efd8db",
+            "size": 7707088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 1000,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "net.rotko.bunker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

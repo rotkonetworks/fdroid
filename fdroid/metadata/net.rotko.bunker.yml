@@ -1,0 +1,20 @@
+Categories:
+  - Security
+  - Money
+
+License: Apache-2.0
+AuthorName: Rotko Networks
+AuthorWebSite: https://rotko.net
+
+WebSite: https://bunker.rotko.net
+SourceCode: https://github.com/rotkonetworks/bunker
+IssueTracker: https://github.com/rotkonetworks/bunker/issues
+
+Binaries: https://github.com/rotkonetworks/bunker/releases/download/v%v/Bunker-v%v.apk
+
+AllowedAPKSigningKeys: d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340
+
+AutoUpdateMode: None
+UpdateCheckMode: Static
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1000
