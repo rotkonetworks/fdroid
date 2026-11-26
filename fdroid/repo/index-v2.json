@@ -14,7 +14,7 @@
       }
     },
     "address": "https://foss.rotko.net/fdroid/repo",
-    "timestamp": 1795711334000,
+    "timestamp": 1795712871000,
     "categories": {
       "Money": {
         "name": {
@@ -37,7 +37,7 @@
           "Money"
         ],
         "issueTracker": "https://github.com/rotkonetworks/bunker/issues",
-        "lastUpdated": 1795711332000,
+        "lastUpdated": 1795712869000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/rotkonetworks/bunker",
         "webSite": "https://bunker.rotko.net",
@@ -49,6 +49,46 @@
         "preferredSigner": "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
       },
       "versions": {
+        "810a2acf83d1470a51023545765e2dc4f1ce15c2349f6f64de4ae0c1ebb0f330": {
+          "added": 1795712869000,
+          "file": {
+            "name": "/Bunker-v0.1.1.apk",
+            "sha256": "810a2acf83d1470a51023545765e2dc4f1ce15c2349f6f64de4ae0c1ebb0f330",
+            "size": 7707088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "0.1.1",
+            "versionCode": 1001,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "net.rotko.bunker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "4b5546d05c0bc0fdf3b5d6b335e5598832f6697e8dbd2fa3a55f73c5e3efd8db": {
           "added": 1795711332000,
           "file": {

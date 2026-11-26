@@ -16,5 +16,5 @@ AllowedAPKSigningKeys: d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43
 
 AutoUpdateMode: None
 UpdateCheckMode: Static
-CurrentVersion: 0.1.0
-CurrentVersionCode: 1000
+CurrentVersion: 0.1.1
+CurrentVersionCode: 1001
