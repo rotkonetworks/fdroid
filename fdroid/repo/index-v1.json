@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1794991793000,
+    "timestamp": 1795706911000,
     "version": 20002,
     "name": "Rotko Networks",
     "icon": "icon.png",
@@ -24,8 +24,8 @@
         "Money"
       ],
       "changelog": "https://github.com/rotkonetworks/zigner/blob/master/CHANGELOG.md",
-      "suggestedVersionName": "0.14.0",
-      "suggestedVersionCode": "14000",
+      "suggestedVersionName": "0.15.0",
+      "suggestedVersionCode": "15000",
       "issueTracker": "https://github.com/rotkonetworks/zigner/issues",
       "license": "GPL-3.0-only",
       "sourceCode": "https://github.com/rotkonetworks/zigner",

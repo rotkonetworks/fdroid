@@ -14,7 +14,7 @@
       }
     },
     "address": "https://foss.rotko.net/fdroid/repo",
-    "timestamp": 1794991793000,
+    "timestamp": 1795706911000,
     "categories": {
       "Money": {
         "name": {
@@ -122,10 +122,7 @@
                 "name": "net.rotko.zigner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "37a487362ba82f15304886a3f5f0f657398a9051bd928990f6cb17c154044e86": {
           "added": 1793762772000,

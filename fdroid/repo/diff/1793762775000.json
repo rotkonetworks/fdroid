@@ -3,7 +3,7 @@
     "description": {
       "en-US": "Official F-Droid repository of Rotko Networks. Ships Zigner, the shielded air-gap signer for Zcash and Penumbra, built and signed by Rotko Networks."
     },
-    "timestamp": 1794991793000
+    "timestamp": 1795706911000
   },
   "packages": {
     "net.rotko.zigner": {
@@ -86,10 +86,7 @@
                 "name": "net.rotko.zigner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         }
       }
     }

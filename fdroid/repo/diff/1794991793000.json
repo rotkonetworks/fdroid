@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1795706911000
+  },
+  "packages": {
+    "net.rotko.zigner": {
+      "versions": {
+        "69fa0bced025eebafe7226d07f49b841a3f9bdbfde6d181b3b20d9943eb96f5a": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1794991793000
+    "timestamp": 1795706911000
   },
   "packages": {
     "net.rotko.zigner": {
@@ -60,10 +60,7 @@
                 "name": "net.rotko.zigner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         }
       }
     }
