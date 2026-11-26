@@ -3,7 +3,7 @@
     "description": {
       "en-US": "F-Droid repository of Rotko Networks. Ships Zigner, the shielded air-gap signer for Zcash and Penumbra, and Bunker, the cold signer for BNB Smart Chain, built and signed by Rotko Networks."
     },
-    "timestamp": 1795712871000
+    "timestamp": 1795718691000
   },
   "packages": {
     "net.rotko.bunker": {
@@ -14,7 +14,7 @@
           "Money"
         ],
         "issueTracker": "https://github.com/rotkonetworks/bunker/issues",
-        "lastUpdated": 1795712869000,
+        "lastUpdated": 1795718689000,
         "license": "Apache-2.0",
         "sourceCode": "https://github.com/rotkonetworks/bunker",
         "webSite": "https://bunker.rotko.net",
@@ -26,6 +26,46 @@
         "preferredSigner": "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
       },
       "versions": {
+        "cb1f697d8358884c7024cd3472550c549e16b693cce62727a437148a56379a8d": {
+          "added": 1795718689000,
+          "file": {
+            "name": "/Bunker-v0.1.2.apk",
+            "sha256": "cb1f697d8358884c7024cd3472550c549e16b693cce62727a437148a56379a8d",
+            "size": 7707088
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86_64"
+            ],
+            "versionName": "0.1.2",
+            "versionCode": 1002,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "net.rotko.bunker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "810a2acf83d1470a51023545765e2dc4f1ce15c2349f6f64de4ae0c1ebb0f330": {
           "added": 1795712869000,
           "file": {

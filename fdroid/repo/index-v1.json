@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1795712871000,
+    "timestamp": 1795718691000,
     "version": 20002,
     "name": "Rotko Networks",
     "icon": "icon.png",
@@ -23,15 +23,15 @@
         "Security",
         "Money"
       ],
-      "suggestedVersionName": "0.1.1",
-      "suggestedVersionCode": "1001",
+      "suggestedVersionName": "0.1.2",
+      "suggestedVersionCode": "1002",
       "issueTracker": "https://github.com/rotkonetworks/bunker/issues",
       "license": "Apache-2.0",
       "sourceCode": "https://github.com/rotkonetworks/bunker",
       "webSite": "https://bunker.rotko.net",
       "added": 1795711332000,
       "packageName": "net.rotko.bunker",
-      "lastUpdated": 1795712869000,
+      "lastUpdated": 1795718689000,
       "localized": {
         "en-US": {
           "name": "Bunker"
@@ -72,6 +72,43 @@
   ],
   "packages": {
     "net.rotko.bunker": [
+      {
+        "added": 1795718689000,
+        "apkName": "Bunker-v0.1.2.apk",
+        "hash": "cb1f697d8358884c7024cd3472550c549e16b693cce62727a437148a56379a8d",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86_64"
+        ],
+        "packageName": "net.rotko.bunker",
+        "sig": "30014d0dbd30b7880321f225527c81ab",
+        "signer": "d728121670177cc1760883c755a692067b455faab015e0ba13c0a5d43031c340",
+        "size": 7707088,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.USE_BIOMETRIC",
+            null
+          ],
+          [
+            "android.permission.USE_FINGERPRINT",
+            null
+          ],
+          [
+            "net.rotko.bunker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 1002,
+        "versionName": "0.1.2"
+      },
       {
         "added": 1795712869000,
         "apkName": "Bunker-v0.1.1.apk",
